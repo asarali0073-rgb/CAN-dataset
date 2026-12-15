@@ -1,0 +1,26 @@
+{
+  "dataset": "Fuzzy_dataset.csv",
+  "algorithm": "Extra_Trees",
+  "accuracy": 1.0,
+  "f1": 1.0,
+  "features": [
+    "ID",
+    "DLC",
+    "D0",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "dt_prev",
+    "dt_same_id",
+    "byte_sum",
+    "nonzero_bytes"
+  ],
+  "classes": {
+    "0": "Normal",
+    "1": "Fuzzy"
+  }
+}
